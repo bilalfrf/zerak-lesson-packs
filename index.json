@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "builtAt": "2026-12-19T13:27:26.606Z",
+  "builtAt": null,
   "packs": {
     "ar_harakat": {
       "bytes": 29001806,
@@ -487,9 +487,9 @@
       "stamp": "831710c92e8c"
     },
     "fa_g3": {
-      "bytes": 56759423,
-      "mb": 54.13,
-      "stamp": "679b2b9ee6e4"
+      "bytes": 57430496,
+      "mb": 54.77,
+      "stamp": "ae9b87c2ea1a"
     }
   }
 }
