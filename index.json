@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "builtAt": "2026-12-20T11:59:17.741Z",
+  "builtAt": "2026-12-20T15:26:43.370Z",
   "packs": {
     "ar_harakat": {
       "bytes": 29001806,
@@ -36,9 +36,9 @@
       "stamp": "cca9458d49ae"
     },
     "ps_core": {
-      "bytes": 71625544,
-      "mb": 68.31,
-      "stamp": "5e3c66b65550"
+      "bytes": 79802902,
+      "mb": 76.11,
+      "stamp": "b3dda9c28104"
     },
     "islamic_topic": {
       "bytes": 233,
