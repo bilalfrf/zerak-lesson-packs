@@ -1,495 +1,499 @@
 {
   "version": 3,
-  "builtAt": null,
+  "builtAt": "2026-12-20T05:48:02.822Z",
   "packs": {
     "ar_harakat": {
       "bytes": 29001806,
       "mb": 27.66
     },
     "ar_letters": {
-      "bytes": 3029842,
+      "bytes": 3029863,
       "mb": 2.89,
-      "stamp": "c55a85fa7b28"
+      "stamp": "f19f7f485ebd"
     },
     "ar_noorani": {
       "bytes": 60962102,
       "mb": 58.14
     },
     "ar_numbers": {
-      "bytes": 4314244,
-      "mb": 4.11
+      "bytes": 1237267,
+      "mb": 1.18,
+      "stamp": "eef945837587"
     },
     "ar_games": {
       "bytes": 9393985,
-      "mb": 8.96
+      "mb": 8.96,
+      "stamp": "c909c2ae71b7"
     },
     "en_core": {
       "bytes": 10454972,
-      "mb": 9.97
+      "mb": 9.97,
+      "stamp": "4afedb0e044e"
     },
     "fa_core": {
-      "bytes": 91866649,
+      "bytes": 91866650,
       "mb": 87.61,
-      "stamp": "421027685be5"
+      "stamp": "cca9458d49ae"
     },
     "ps_core": {
-      "bytes": 33626787,
-      "mb": 32.07,
-      "stamp": "1382c5f6fa24"
+      "bytes": 71625544,
+      "mb": 68.31,
+      "stamp": "5e3c66b65550"
     },
     "islamic_topic": {
       "bytes": 233,
-      "mb": 0
+      "mb": 0,
+      "stamp": "d7907dea2b11"
     },
     "ps_g1_letters": {
-      "bytes": 17473716,
-      "mb": 16.66,
-      "stamp": "a0aa0ea4044f"
+      "bytes": 16908833,
+      "mb": 16.13,
+      "stamp": "4079585fe7f9"
     },
     "ps_g1_alif": {
-      "bytes": 529417,
-      "mb": 0.5,
-      "stamp": "14a115d0efa4"
+      "bytes": 734917,
+      "mb": 0.7,
+      "stamp": "8a4406aec0ac"
     },
     "ps_g1_as": {
       "bytes": 235981,
       "mb": 0.23,
-      "stamp": "9d0cedb55a14"
+      "stamp": "519671038a29"
     },
     "ps_g1_ba": {
       "bytes": 248969,
       "mb": 0.24,
-      "stamp": "0887b6a001a4"
+      "stamp": "4a3269266a1f"
     },
     "ps_g1_pa": {
       "bytes": 293374,
       "mb": 0.28,
-      "stamp": "4e172b72ff07"
+      "stamp": "9a15cb6b89b0"
     },
     "ps_g1_ta": {
-      "bytes": 340194,
+      "bytes": 336664,
       "mb": 0.32,
-      "stamp": "fb4fe608a4c5"
+      "stamp": "cf55ea9959cb"
     },
     "ps_g1_tte": {
       "bytes": 474608,
       "mb": 0.45,
-      "stamp": "01cd0181a123"
+      "stamp": "95dc0f56320e"
     },
     "ps_g1_tha": {
-      "bytes": 609249,
+      "bytes": 609250,
       "mb": 0.58,
-      "stamp": "8024cdb669f0"
+      "stamp": "381243a27b16"
     },
     "ps_g1_jeem": {
       "bytes": 477253,
       "mb": 0.46,
-      "stamp": "4bdb1fc5baeb"
+      "stamp": "c63586766154"
     },
     "ps_g1_che": {
-      "bytes": 591669,
+      "bytes": 588907,
       "mb": 0.56,
-      "stamp": "0d7c9ddb8a8d"
+      "stamp": "b5ae7ee40cf3"
     },
     "ps_g1_tse": {
       "bytes": 622281,
       "mb": 0.59,
-      "stamp": "76656be37d55"
+      "stamp": "abe5898590a8"
     },
     "ps_g1_dze": {
       "bytes": 523158,
       "mb": 0.5,
-      "stamp": "2aec93665332"
+      "stamp": "a0ca1e048445"
     },
     "ps_g1_heh": {
       "bytes": 652335,
       "mb": 0.62,
-      "stamp": "22a8a1732c3e"
+      "stamp": "91d27dc87c50"
     },
     "ps_g1_khe": {
-      "bytes": 533435,
+      "bytes": 533436,
       "mb": 0.51,
-      "stamp": "e101fa443e5e"
+      "stamp": "6f481ebfb58e"
     },
     "ps_g1_dal": {
-      "bytes": 453911,
+      "bytes": 453912,
       "mb": 0.43,
-      "stamp": "2bf3a4dfe98a"
+      "stamp": "8240cc7b5120"
     },
     "ps_g1_ddal": {
       "bytes": 485078,
       "mb": 0.46,
-      "stamp": "b4d08f0a07a7"
+      "stamp": "d8c3bce2d6d1"
     },
     "ps_g1_zal": {
       "bytes": 531624,
       "mb": 0.51,
-      "stamp": "6306faa9e43b"
+      "stamp": "cffdf3f54835"
     },
     "ps_g1_re": {
-      "bytes": 687796,
-      "mb": 0.66,
-      "stamp": "799d1b0a1da2"
+      "bytes": 615830,
+      "mb": 0.59,
+      "stamp": "13e276dadc87"
     },
     "ps_g1_rre": {
-      "bytes": 697885,
-      "mb": 0.67,
-      "stamp": "a1951ad9905a"
+      "bytes": 663538,
+      "mb": 0.63,
+      "stamp": "2d9f6184ba08"
     },
     "ps_g1_ze": {
       "bytes": 745468,
       "mb": 0.71,
-      "stamp": "86167b7eb1ed"
+      "stamp": "7cf797489a38"
     },
     "ps_g1_zhe": {
-      "bytes": 504299,
-      "mb": 0.48,
-      "stamp": "17bd9e25db96"
+      "bytes": 783686,
+      "mb": 0.75,
+      "stamp": "aff05ecafbee"
     },
     "ps_g1_sin": {
       "bytes": 584132,
       "mb": 0.56,
-      "stamp": "c7d649c82d0a"
+      "stamp": "f9ed628abe27"
     },
     "ps_g1_shin": {
-      "bytes": 473646,
-      "mb": 0.45,
-      "stamp": "a3f6022b7cac"
+      "bytes": 448277,
+      "mb": 0.43,
+      "stamp": "a72d048823b5"
     },
     "ps_g1_gge": {
-      "bytes": 197810,
-      "mb": 0.19,
-      "stamp": "3441cdfc38eb"
+      "bytes": 783686,
+      "mb": 0.75,
+      "stamp": "57ca9e2177da"
     },
     "ps_g1_xhin": {
-      "bytes": 252471,
-      "mb": 0.24,
-      "stamp": "116181f2ebab"
+      "bytes": 441112,
+      "mb": 0.42,
+      "stamp": "b9e2ba4b9146"
     },
     "ps_g1_sad": {
-      "bytes": 161351,
-      "mb": 0.15,
-      "stamp": "7c3e265141b7"
+      "bytes": 620787,
+      "mb": 0.59,
+      "stamp": "2c198e6a6c44"
     },
     "ps_g1_dad": {
-      "bytes": 298934,
-      "mb": 0.29,
-      "stamp": "84a16fad9204"
+      "bytes": 468132,
+      "mb": 0.45,
+      "stamp": "59a54b38137b"
     },
     "ps_g1_toy": {
-      "bytes": 217163,
-      "mb": 0.21,
-      "stamp": "885fa9611153"
+      "bytes": 514281,
+      "mb": 0.49,
+      "stamp": "a6e78343a6b1"
     },
     "ps_g1_zoy": {
-      "bytes": 341285,
-      "mb": 0.33,
-      "stamp": "a82378433878"
+      "bytes": 581428,
+      "mb": 0.55,
+      "stamp": "014e2334c8ba"
     },
     "ps_g1_ain": {
-      "bytes": 184134,
-      "mb": 0.18,
-      "stamp": "0b2d51ffe841"
+      "bytes": 525698,
+      "mb": 0.5,
+      "stamp": "7a9a6cd71522"
     },
     "ps_g1_ghain": {
-      "bytes": 340259,
-      "mb": 0.32,
-      "stamp": "7a82ab94b850"
+      "bytes": 507477,
+      "mb": 0.48,
+      "stamp": "036c07baf266"
     },
     "ps_g1_fe": {
-      "bytes": 298308,
-      "mb": 0.28,
-      "stamp": "cb42784aaa25"
+      "bytes": 489325,
+      "mb": 0.47,
+      "stamp": "a8cab494f41f"
     },
     "ps_g1_qaf": {
-      "bytes": 265165,
-      "mb": 0.25,
-      "stamp": "94b18fddbd27"
+      "bytes": 548950,
+      "mb": 0.52,
+      "stamp": "47c4515fb48b"
     },
     "ps_g1_kaf": {
-      "bytes": 325106,
-      "mb": 0.31,
-      "stamp": "cd77c50a8c90"
+      "bytes": 382653,
+      "mb": 0.36,
+      "stamp": "b886930e5b2d"
     },
     "ps_g1_gaf": {
-      "bytes": 264339,
-      "mb": 0.25,
-      "stamp": "e67b845e0015"
+      "bytes": 565398,
+      "mb": 0.54,
+      "stamp": "fa5731417cd3"
     },
     "ps_g1_lam": {
-      "bytes": 206605,
-      "mb": 0.2,
-      "stamp": "ca25c9805bc8"
+      "bytes": 422797,
+      "mb": 0.4,
+      "stamp": "ea8a154bc4a0"
     },
     "ps_g1_mim": {
-      "bytes": 429420,
-      "mb": 0.41,
-      "stamp": "150629712918"
+      "bytes": 587456,
+      "mb": 0.56,
+      "stamp": "f0896abbaf4f"
     },
     "ps_g1_nun": {
-      "bytes": 306775,
-      "mb": 0.29,
-      "stamp": "bc9be32d415f"
+      "bytes": 508628,
+      "mb": 0.49,
+      "stamp": "218fa2e31925"
     },
     "ps_g1_nnun": {
-      "bytes": 352461,
-      "mb": 0.34,
-      "stamp": "a54659d5b3ed"
+      "bytes": 568361,
+      "mb": 0.54,
+      "stamp": "2b16c0b20fdf"
     },
     "ps_g1_waw": {
-      "bytes": 200287,
-      "mb": 0.19,
-      "stamp": "abf06a566ac3"
+      "bytes": 630020,
+      "mb": 0.6,
+      "stamp": "33f1cfd78915"
     },
     "ps_g1_he": {
-      "bytes": 373334,
-      "mb": 0.36,
-      "stamp": "d6fe5230561d"
+      "bytes": 486312,
+      "mb": 0.46,
+      "stamp": "a1a0844de776"
     },
     "ps_g1_ye": {
-      "bytes": 565941,
-      "mb": 0.54,
-      "stamp": "5d067b327b13"
+      "bytes": 651577,
+      "mb": 0.62,
+      "stamp": "35526d93669b"
     },
     "ps_g1_ee": {
-      "bytes": 491547,
-      "mb": 0.47,
-      "stamp": "850196d3ea47"
+      "bytes": 462119,
+      "mb": 0.44,
+      "stamp": "eb8efc9a181c"
     },
     "ps_g1_ey": {
-      "bytes": 551133,
-      "mb": 0.53,
-      "stamp": "a0df14281d50"
+      "bytes": 737861,
+      "mb": 0.7,
+      "stamp": "374c2b676da0"
     },
     "ps_g1_yay": {
-      "bytes": 499998,
-      "mb": 0.48,
-      "stamp": "abba006056cf"
+      "bytes": 474081,
+      "mb": 0.45,
+      "stamp": "66a9abb1f35b"
     },
     "ps_g1_yeh": {
-      "bytes": 331284,
-      "mb": 0.32,
-      "stamp": "6cf68836709f"
+      "bytes": 384249,
+      "mb": 0.37,
+      "stamp": "af5b082d7a1b"
     },
     "ps_g1_watan": {
-      "bytes": 166735,
-      "mb": 0.16,
-      "stamp": "5c62927c0289"
+      "bytes": 492408,
+      "mb": 0.47,
+      "stamp": "2302a36e43fe"
     },
     "ps_g1_flag": {
-      "bytes": 346666,
-      "mb": 0.33,
-      "stamp": "d86f27882bef"
+      "bytes": 474860,
+      "mb": 0.45,
+      "stamp": "477a70214fd7"
     },
     "ps_g1_respect": {
-      "bytes": 437940,
-      "mb": 0.42,
-      "stamp": "2309b3ca6c82"
+      "bytes": 803429,
+      "mb": 0.77,
+      "stamp": "0f54aac51604"
     },
     "ar_alharakat": {
-      "bytes": 14199029,
+      "bytes": 14199067,
       "mb": 13.54,
-      "stamp": "0b2f5addfeb1"
+      "stamp": "801b44e3aed8"
     },
     "ar_fatha": {
-      "bytes": 1766762,
+      "bytes": 1766772,
       "mb": 1.68,
-      "stamp": "d7ec61e2dbff"
+      "stamp": "19fa613b8c58"
     },
     "ar_kasra": {
-      "bytes": 2131577,
+      "bytes": 2131583,
       "mb": 2.03,
-      "stamp": "0a1d4c11a663"
+      "stamp": "89008881a844"
     },
     "ar_damma": {
-      "bytes": 2449874,
+      "bytes": 2449881,
       "mb": 2.34,
-      "stamp": "a213aa70fccf"
+      "stamp": "9beead4dc2cd"
     },
     "ar_fathaten": {
-      "bytes": 2538493,
+      "bytes": 2538497,
       "mb": 2.42,
-      "stamp": "c1f9253e8b09"
+      "stamp": "078ab393f97d"
     },
     "ar_kasraten": {
-      "bytes": 2143522,
+      "bytes": 2143526,
       "mb": 2.04,
-      "stamp": "18a5223890df"
+      "stamp": "36d1c64e3058"
     },
     "ar_dammaten": {
-      "bytes": 2149444,
+      "bytes": 2149448,
       "mb": 2.05,
-      "stamp": "a9ec82157b6a"
+      "stamp": "7933827a16c6"
     },
     "ar_murakkab": {
-      "bytes": 7424470,
+      "bytes": 7424494,
       "mb": 7.08,
-      "stamp": "b0764981130b"
+      "stamp": "63b59671dd3c"
     },
     "ar_muqattaat": {
-      "bytes": 2149614,
+      "bytes": 2149638,
       "mb": 2.05,
-      "stamp": "1ac3ab1fb857"
+      "stamp": "75fb8ef53aca"
     },
     "ar_mutaharrik": {
-      "bytes": 1806018,
+      "bytes": 1806043,
       "mb": 1.72,
-      "stamp": "bb4f9b3c83d1"
+      "stamp": "7d408e638219"
     },
     "ar_tanween": {
-      "bytes": 1452915,
+      "bytes": 1452941,
       "mb": 1.39,
-      "stamp": "1b3b6218c978"
+      "stamp": "c7a147eba8c9"
     },
     "ar_tanween_drill": {
-      "bytes": 28756200,
-      "mb": 27.42,
-      "stamp": "a3107b99a66d"
+      "bytes": 47485757,
+      "mb": 45.29,
+      "stamp": "38284e76d5b7"
     },
     "ar_saghira": {
-      "bytes": 2244237,
+      "bytes": 2244263,
       "mb": 2.14,
-      "stamp": "5c96a102c365"
+      "stamp": "b0724aabc69c"
     },
     "ar_sukun": {
-      "bytes": 3747028,
-      "mb": 3.57,
-      "stamp": "84e61d0743d1"
+      "bytes": 39578051,
+      "mb": 37.74,
+      "stamp": "2eb9732f3366"
     },
     "ar_madi": {
-      "bytes": 8801664,
+      "bytes": 8801690,
       "mb": 8.39,
-      "stamp": "195c9d829a82"
+      "stamp": "d9b324c9302e"
     },
     "en_dlg_bigsandwich": {
       "bytes": 486680,
       "mb": 0.46,
-      "stamp": "a23014f7793f"
+      "stamp": "882985446e08"
     },
     "en_dlg_morefood": {
-      "bytes": 489333,
+      "bytes": 489332,
       "mb": 0.47,
-      "stamp": "b8dde958946c"
+      "stamp": "794641f44274"
     },
     "en_dlg_languagelesson": {
       "bytes": 442746,
       "mb": 0.42,
-      "stamp": "80e006a6abd0"
+      "stamp": "ef79675240de"
     },
     "en_gr_nouns": {
       "bytes": 1046942,
       "mb": 1,
-      "stamp": "d880c7cc45f2"
+      "stamp": "60a8d4a5c7bb"
     },
     "en_gr_verbs": {
       "bytes": 914288,
       "mb": 0.87,
-      "stamp": "e58e0a6b06b0"
+      "stamp": "0c212282529a"
     },
     "en_gr_adjectives": {
       "bytes": 987138,
       "mb": 0.94,
-      "stamp": "10545cbe322f"
+      "stamp": "333d53129ee1"
     },
     "en_gr_adverbs": {
       "bytes": 1158623,
       "mb": 1.1,
-      "stamp": "68cef96e6ef7"
+      "stamp": "cd81def813ce"
     },
     "en_gr_summary": {
-      "bytes": 297386,
+      "bytes": 297385,
       "mb": 0.28,
-      "stamp": "77a6619eec5f"
+      "stamp": "74459ad51126"
     },
     "islam_basicfacts": {
       "bytes": 1892116,
       "mb": 1.8,
-      "stamp": "aabe7cb7f5fe"
+      "stamp": "95ee0866afdb"
     },
     "islam_fivepillars": {
-      "bytes": 437843,
+      "bytes": 437842,
       "mb": 0.42,
-      "stamp": "23a64a2ac076"
+      "stamp": "f3b663216e9d"
     },
     "islam_sixpillars": {
       "bytes": 406568,
       "mb": 0.39,
-      "stamp": "0e7fa3215937"
+      "stamp": "f5365b533841"
     },
     "islam_holyquran": {
-      "bytes": 1049310,
+      "bytes": 1049308,
       "mb": 1,
-      "stamp": "9e2c914e2b46"
+      "stamp": "e82762ce72ed"
     },
     "islam_ourprophet": {
-      "bytes": 1228096,
+      "bytes": 1228095,
       "mb": 1.17,
-      "stamp": "218cd27c669e"
+      "stamp": "1ea0cd6b166f"
     },
     "islam_everydaywords": {
-      "bytes": 1818942,
+      "bytes": 1818941,
       "mb": 1.73,
-      "stamp": "e918beb45aeb"
+      "stamp": "98331e0a1ba1"
     },
     "islam_goodbehavior": {
       "bytes": 987216,
       "mb": 0.94,
-      "stamp": "f3021332e894"
+      "stamp": "7e3d2d74155a"
     },
     "islam_prayerfasting": {
       "bytes": 1366516,
       "mb": 1.3,
-      "stamp": "09935b4fb831"
+      "stamp": "348c24dfa561"
     },
     "islam_religiousdays": {
-      "bytes": 359697,
+      "bytes": 359698,
       "mb": 0.34,
-      "stamp": "5c1f393e90f8"
+      "stamp": "dc462e38becc"
     },
     "islam_shortfacts": {
       "bytes": 1598323,
       "mb": 1.52,
-      "stamp": "0ec50dab4955"
+      "stamp": "77f27ade8ec5"
     },
     "en_gr_subjectpronoun": {
       "bytes": 298276,
       "mb": 0.28,
-      "stamp": "e22f2f6946fe"
+      "stamp": "2e0098e0f348"
     },
     "en_gr_objectpronoun": {
       "bytes": 190589,
       "mb": 0.18,
-      "stamp": "7a00bb3941b2"
+      "stamp": "0affa3e92112"
     },
     "en_gr_demonstratives": {
-      "bytes": 254561,
+      "bytes": 254562,
       "mb": 0.24,
-      "stamp": "8da42801742c"
+      "stamp": "80b3d5b80d9c"
     },
     "en_gr_cancant": {
-      "bytes": 116903,
+      "bytes": 117651,
       "mb": 0.11,
-      "stamp": "f00c1165619e"
+      "stamp": "6d5bd0075034"
     },
     "en_gr_questionwords": {
-      "bytes": 162997,
+      "bytes": 163974,
       "mb": 0.16,
-      "stamp": "4f573d72a1da"
+      "stamp": "bb70d96f3bdd"
     },
     "en_words": {
-      "bytes": 24353961,
-      "mb": 23.23,
-      "stamp": "5a0433415f22"
+      "bytes": 2818552,
+      "mb": 2.69,
+      "stamp": "dc913fe35d2e"
     },
     "ps_g2_core": {
-      "bytes": 40305297,
+      "bytes": 40305296,
       "mb": 38.44,
-      "stamp": "831710c92e8c"
+      "stamp": "4687f55f58b1"
     },
     "fa_g3": {
-      "bytes": 57430496,
-      "mb": 54.77,
-      "stamp": "ae9b87c2ea1a"
+      "bytes": 78844689,
+      "mb": 75.19,
+      "stamp": "c099b74419ed"
     }
   }
 }
